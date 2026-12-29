@@ -6,5 +6,6 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
-	<classpathentry kind="output" path="out"/>
+	<classpathentry kind="lib" path="C:/Users/Ashwin V/Desktop/WorkHub/lib/mysql-connector-j-26.10.0/mysql-connector-j-26.10.0/mysql-connector-j-26.10.0.jar"/>
+	<classpathentry kind="output" path="bin"/>
 </classpath>
